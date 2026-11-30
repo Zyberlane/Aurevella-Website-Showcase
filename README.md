@@ -75,7 +75,7 @@ through this showcase.
 ## Credits & Attribution
 
 - Original creative work: Gireesh Kumar Reddy, adapted with permission.
-- Adaptation and management: Dilux Lane / Zyberlane.
+- Adaptation and management: Zyberlane.
 - Fonts: Cinzel, Cormorant Garamond, Great Vibes and Jost under the SIL Open Font License.
 - Imagery and media remain subject to their original rights; no independent clearance is claimed.
 
